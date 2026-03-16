@@ -1,0 +1,79 @@
+/* sayt ishga tushganda */
+console.log("Sayt ishga tushdi");
+
+/* salom xabar */
+function sayHello(){
+    alert("Salom! Saytga xush kelibsiz");
+}
+
+/* matnni o'zgartirish */
+function changeText(){
+    document.getElementById("text").innerHTML = "Matn o'zgardi!";
+}
+
+/* fon rangini o'zgartirish */
+function changeBackground(){
+    document.body.style.background = "lightblue";
+}
+
+/* inputdan ism olish */
+function getName(){
+    let name = document.getElementById("name").value;
+    alert("Salom " + name);
+}
+
+/* hisoblagich */
+let count = 0;
+
+function increase(){
+    count++;
+    document.getElementById("counter").innerHTML = count;
+}
+
+function decrease(){
+    count--;
+    document.getElementById("counter").innerHTML = count;
+}
+
+/* elementni yashirish */
+function hideBox(){
+    document.getElementById("box").style.display = "none";
+}
+
+/* elementni ko'rsatish */
+function showBox(){
+    document.getElementById("box").style.display = "block";
+}
+
+/* vaqt chiqarish */
+function showTime(){
+    let time = new Date();
+    document.getElementById("time").innerHTML = time.toLocaleTimeString();
+}
+
+setInterval(showTime,1000);
+
+/* random son */
+function randomNumber(){
+    let num = Math.floor(Math.random()*100);
+    console.log("Random son:", num);
+}
+
+/* array bilan ishlash */
+let fruits = ["Olma","Banan","Uzum","Shaftoli"];
+
+fruits.forEach(function(item){
+    console.log(item);
+});
+
+/* forma tekshirish */
+function validateForm(){
+    let name = document.getElementById("name").value;
+
+    if(name === ""){
+        alert("Ism kiriting!");
+        return false;
+    }
+
+    alert("Forma yuborildi!");
+}
